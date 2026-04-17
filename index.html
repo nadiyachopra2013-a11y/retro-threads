@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Retro Threads - Vintage Clothing Collection">
+    <title>Retro Threads - Vintage Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:wght@400;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Retro Threads</h1>
+        <p>Step into style with our curated collection of vintage clothing, where timeless fashion meets sustainable elegance.</p>
+        <a href="#shop" class="btn">Explore Collection</a>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="shop" id="shop">
+        <h2>Our Vintage Collection</h2>
+        <div class="filters">
+            <select id="gender-filter">
+                <option value="">All Genders</option>
+                <option value="men">Men's</option>
+                <option value="women">Women's</option>
+            </select>
+            <select id="era-filter">
+                <option value="">All Eras</option>
+                <option value="2000s">2000s</option>
+                <option value="2005s">2005s</option>
+                <option value="2010s">2010s</option>
+                <option value="2015s">2015s</option>
+            </select>
+            <input type="text" id="search-bar" placeholder="Search by name...">
+            <button onclick="filterProducts()">Filter</button>
+        </div>
+
+        <div class="clothing-grid">
+            <!-- All Products -->
+            <div class="clothing-card" data-gender="women" data-era="2000s">
+                <img src="images/Polka Dot Dress.png" alt="Polka Dot Dress">
+                <h3>Polka Dot Dress</h3>
+                <p>₹3500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2010s">
+                <img src="images/1970s Leather Jacket.png" alt="Leather Jacket">
+                <h3>Leather Jacket</h3>
+                <p>₹5600</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2015s">
+                <img src="images/1960s A-Line Skirt.png.webp" alt="A-Line Skirt">
+                <h3>A-Line Skirt</h3>
+                <p>₹4590</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2010s">
+                <img src="images/1980s Plaid Shirt.png.webp" alt="Plaid Shirt">
+                <h3>Plaid Shirt</h3>
+                <p>₹3400</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2015s">
+                <img src="images/70s Floral Maxi Dress.png" alt="Floral Maxi Dress">
+                <h3>Floral Maxi Dress</h3>
+                <p>₹5000</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2005s">
+                <img src="images/1960s Retro Cat Eye Sunglasses.png" alt="Retro Cat Eye Sunglasses">
+                <h3>Retro Cat Eye Sunglasses</h3>
+                <p>₹4500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2005s">
+                <img src="images/1960s Platform Disco Shoes.png" alt="Platform Disco Shoes">
+                <h3>Platform Disco Shoes</h3>
+                <p>₹2300</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2000s">
+                <img src="images/1970s Art Deco Pearl Necklace.png" alt="Art Deco Pearl Necklace">
+                <h3>Art Deco Pearl Necklace</h3>
+                <p>₹5500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2005s">
+                <img src="images/90s Denim Overalls.png.avif" alt="Denim Overalls">
+                <h3>Denim Overalls</h3>
+                <p>₹7000</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2015s">
+                <img src="images/Vintage Gucci Handbag.png" alt="Vintage Gucci Handbag">
+                <h3>Vintage Gucci Handbag</h3>
+                <p>₹3500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2010s">
+                <img src="images/Retro Windbreaker.png.webp" alt="Retro Windbreaker">
+                <h3>Retro Windbreaker</h3>
+                <p>₹3560</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2000s">
+                <img src="images/Victorian Cameo Brooch.png" alt="Victorian Cameo Brooch">
+                <h3>Victorian Cameo Brooch</h3>
+                <p>₹5000</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2000s">
+                <img src="images/60s Go-Go Boots.png.webp" alt="Go-Go Boots">
+                <h3>Go-Go Boots</h3>
+                <p>₹2300</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2010s">
+                <img src="images/Paisley Silk Scarf.png" alt="Paisley Silk Scarf">
+                <h3>Paisley Silk Scarf</h3>
+                <p>₹6700</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2000s">
+                <img src="images/Vintage Band T-Shirt.png" alt="Vintage Band T-Shirt">
+                <h3>Vintage Band T-Shirt</h3>
+                <p>₹5400</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2015s">
+                <img src="images/Disco Fever Denim.png" alt="Disco Fever Denim">
+                <h3>Disco Fever Denim</h3>
+                <p>₹3400</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2000s">
+                <img src="images/velvet Moon Blouse.png" alt="Velvet Moon Blouse">
+                <h3>Velvet Moon Blouse</h3>
+                <p>₹2300</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="women" data-era="2015s">
+                <img src="images/High-Waist Trousers.png.webp" alt="High-Waist Trousers">
+                <h3>High-Waist Trousers</h3>
+                <p>₹1200</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2000s">
+                <img src="images/Retro Black Jacket.png.webp" alt="Retro Black Jacket">
+                <h3>Retro Black Jacket</h3>
+                <p>₹8600</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="clothing-card" data-gender="men" data-era="2015s">
+                <img src="images/Mod Suit.png" alt="Mod Suit">
+                <h3>Mod Suit</h3>
+                <p>₹7600</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Retro Threads</h2>
+        <p>Retro Threads is founded in 2025 by a group of passionate vintage lovers who wanted to revive the magic of fashion from the past while caring for the future of our planet.</p>
+        <p>At Retro Threads, we believe that true style is timeless. Each piece in our collection is thoughtfully selected, telling a story of its era.</p>
+        <p>What makes us different is our strong commitment to <strong>sustainable fashion</strong>. When you shop with us, you are joining a community that values style, history, and the environment.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Get in Touch</h2>
+        <form id="contactForm">
+            <input type="text" id="userName" placeholder="Your Name" required>
+            <input type="email" id="userEmail" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="button" onclick="sendEmail()">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Contact Us: <a href="mailto:retrothreads1212@gmail.com">retrothreads1212@gmail.com</a> | +91 9588599940</p>
+        <div class="social">
+            <a href="https://www.instagram.com/retrothreads1212"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/17VGnZdKWK/"><i class="fab fa-facebook"></i></a>
+            <a href="https://in.pinterest.com/retrothreads1212/"><i class="fab fa-pinterest"></i></a>
+        </div>
+        <p>&copy; 2025 Retro Threads. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
